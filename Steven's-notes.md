@@ -17,4 +17,4 @@ Having spoke with [Hortimare](http://hortimare.com/) I found out that
 Hortimare is basically a hatchery, which means they could *conceivably* be the people
 to help create a salt-water version of Spirulina. 
 
-Called [ECN's Biomass department](tel:+31885154626) waiting to here back regarding contacts
+Called ECN's Biomass department (tel: +31 88 51 54 626) waiting to here back regarding contacts

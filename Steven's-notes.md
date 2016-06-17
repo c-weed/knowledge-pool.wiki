@@ -1,3 +1,15 @@
+
+### activity log:
+
+|date | company name | contact name | contact address | notes |
+|:--:|:--:|:--:|:--:|:--:|
+|14.06.2016 | Hortimare | Petra | +31 | [skip to notes](#hortimare) |
+|15.06.2016 | ECN (Biomass Dept.) | | [skip to notes](#ecn) |
+|17.06.2016 | SAMS | | |
+
+
+### Hortimare
+
 Having spoke with [Hortimare](http://hortimare.com/) I found out that
 
 1. the view a disconnect between demand and supply (with demand > supply)
@@ -17,4 +29,7 @@ Having spoke with [Hortimare](http://hortimare.com/) I found out that
 Hortimare is basically a hatchery, which means they could *conceivably* be the people
 to help create a salt-water version of Spirulina. 
 
+### ECN
 Called ECN's Biomass department (tel: +31 88 51 54 626) waiting to here back regarding contacts
+
+### SAMS

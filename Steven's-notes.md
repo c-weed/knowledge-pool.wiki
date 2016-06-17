@@ -1,11 +1,17 @@
 
 ### activity log:
 
-|date | company name | contact name | contact address | notes |
+|date | company name / position | contact name | contact address | notes |
 |:--:|:--:|:--:|:--:|:--:|
 |14.06.2016 | Hortimare | Petra | +31 | [skip to notes](#hortimare) |
 |15.06.2016 | ECN (Biomass Dept.) | | [skip to notes](#ecn) |
 |17.06.2016 | SAMS | | |
+|17.06.2016 | MacroFuels Coordinator | Anne-Belinda Bjerre | Tel: +4572202912, Email: anbj@teknologisk.dk | [skip to notes](#macrofuels) |
+|17.06.2016 | MacroFuels Communications Officer | Rita Clancy | Tel: +493022328439, Email: r.clancy@eurida-research.com | didn't pick up, try again later |
+
+
+### MacroFuels 
+...
 
 
 ### Hortimare

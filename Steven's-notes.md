@@ -3,6 +3,37 @@
 [google spreadsheet](https://docs.google.com/spreadsheets/d/1w3YfRFK4CN6yQ_yzMqc77-93JCtLAtGuNp_1NFp32HQ/edit#gid=0)
 (you'll have to request access to view)
 
+### Greenwave
+
+#### Market viability
+- no commercial farm market in the US
+- 4 farms under greenwave
+- difficult to lease public water space (huge barrier -- major part of the greenwave programming)
+- invited to participate in Trinidad & Tobago
+- little research on commercial viability of seaweed
+- still don't know best species, growing seasons
+- a ton of uncertainty
+- see exponential market growth, year-over-year
+- don't have enough supply
+- not a lack of interest in farmers
+- legislation is *the* barrier
+- once we can permit 50-100 farms at a time, things will be better
+- still don't have infrastructure to buy/process seaweed
+- 3-5yr projections on when these barriers will be desolved
+- 100k-1M tonnes of seaweed (per year?) once we have 100+ farms up and running
+
+#### Immediate problems with distribution
+- packaging and distributing fresh product is still an issue
+- getting driven to chefs within 5 hour drive
+- blanch the kelp to extend shelf-life to 7-14days
+- frozen can last >= 3 years
+- probably an easily solved problem
+
+#### Support
+- some foundation support
+- some NF&W and USDA grant money
+
+
 ### SAMS
 ...
 
